@@ -50,11 +50,4 @@ With R4 fitted, the battery temperature is not monitored.
 
 ## Libraries
 
-All project-specific symbols, footprints and 3D models are in this repository. The rest comes from the standard KiCad 10 libraries.
-
-`My_Symbols` also holds parts prepared for a future integrated board (MAX17048, XIAO nRF52840 with Wio-SX1262, BHC-18650-1P battery holder). They are not used on this board and have not been tested on a real PCB. The XIAO and battery holder 3D models are simplified.
-
-## Third-party files
-
-- `lib/Seeed_Studio_XIAO_Series.kicad_sym`, `lib/footprints.pretty/XIAO-nRF52840-DIP.kicad_mod` and `lib/footprints.pretty/XIAO-nRF52840-SMD.kicad_mod` come from the Seeed Studio [OPL_Kicad_Library](https://github.com/Seeed-Studio/OPL_Kicad_Library), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- `lib/footprints.pretty/MAX17048_TDFN-8.kicad_mod` is a modified copy of a footprint from the [KiCad libraries](https://www.kicad.org/libraries/license/), licensed under CC BY-SA 4.0 with the KiCad design exception. The name and the 3D model link were changed.
+Project-specific symbols and footprints are in this repository. The rest, including 3D models, comes from the standard KiCad 10 libraries.
