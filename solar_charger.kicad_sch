@@ -34,7 +34,7 @@
 					)
 				)
 			)
-			(property "Footprint" "WSON10_DLH_TEX"
+			(property "Footprint" "footprints:WSON10_DLH_TEX"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
