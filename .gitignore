@@ -1,0 +1,13 @@
+# KiCad local files
+.history/
+*.kicad_prl
+*.lck
+*-backups/
+*.bak
+fp-info-cache
+
+# Generated outputs (attach them to a release instead)
+*.zip
+*.step
+!lib/3d/*.step
+bom/
